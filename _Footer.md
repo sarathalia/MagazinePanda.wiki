@@ -1,1 +1,0 @@
-https://s4.static.brasilescola.uol.com.br/img/2019/09/panda.jpg
